@@ -1,0 +1,83 @@
+.pokedex-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #f8f8f8;
+  border: 4px solid #ff0000; /* Pokéball red */
+  border-radius: 12px;
+  font-family: 'Trebuchet MS', sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+h2, h3 {
+  text-align: center;
+  color: #ff0000;
+  text-shadow: 1px 1px #fff;
+}
+
+.pokemon-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.pokemon-form label {
+  display: block;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0.3rem;
+}
+
+.pokemon-form input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 2px solid #333;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn-submit {
+  background: #ffcc00; /* Pikachu yellow */
+  color: #333;
+  font-weight: bold;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn-submit:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-submit:hover:not(:disabled) {
+  transform: scale(1.05);
+  background: #ffdd33;
+}
+
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.pokemon-card {
+  background: #fff;
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+.pokemon-card strong {
+  color: #ff0000;
+}
+
+.pokemon-card span {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  color: #555;
+}
