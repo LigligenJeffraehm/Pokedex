@@ -14,7 +14,7 @@ private formBuilder = inject(FormBuilder);
 pokemonForm = this.formBuilder.nonNullable.group({
   name:['', Validators.required],
   type:['', Validators.required],
-  level:[1, Validators.required, Validators.min(1)],
+  level:['', Validators.required, Validators.min(1)],
   nature:['', Validators.required],
 })
 ngOnInit(){
